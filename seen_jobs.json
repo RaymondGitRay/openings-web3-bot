@@ -237,91 +237,91 @@
   },
   "workable:activate-interactive-pte-ltd": {
    "ch": "tech",
-   "fails": 1,
+   "fails": 0,
    "found": "2026-10-20",
    "name": "Activate Interactive Pte Ltd",
    "via": "job link"
   },
   "workable:anza-xyz": {
-   "fails": 1,
+   "fails": 0,
    "found": "2026-10-17",
    "name": "Anza",
    "via": "careers page"
   },
   "workable:bask-health-1": {
    "ch": "tech",
-   "fails": 1,
+   "fails": 0,
    "found": "2026-12-09",
    "name": "Bask Health",
    "via": "job link"
   },
   "workable:fuku": {
    "ch": "tech",
-   "fails": 1,
+   "fails": 0,
    "found": "2026-11-15",
    "name": "Fuku",
    "via": "job link"
   },
   "workable:gotymex": {
    "ch": "web3",
-   "fails": 1,
+   "fails": 0,
    "found": "2026-11-19",
    "name": "GoTymeX",
    "via": "job link"
   },
   "workable:hirehawk": {
    "ch": "tech",
-   "fails": 1,
+   "fails": 0,
    "found": "2026-12-09",
    "name": "HireHawk",
    "via": "job link"
   },
   "workable:redairship": {
    "ch": "tech",
-   "fails": 1,
+   "fails": 0,
    "found": "2026-11-09",
    "name": "Red Airship",
    "via": "job link"
   },
   "workable:seeq": {
    "ch": "tech",
-   "fails": 1,
+   "fails": 0,
    "found": "2026-10-20",
    "name": "Self Financial",
    "via": "job link"
   },
   "workable:xcellink": {
    "ch": "tech",
-   "fails": 1,
+   "fails": 0,
    "found": "2026-11-09",
    "name": "Xcellink Pte Ltd",
    "via": "job link"
   },
   "workable:zodia-custody": {
-   "fails": 1,
+   "fails": 0,
    "found": "2026-10-17",
    "name": "Zodia Custody",
    "via": "careers page"
   }
  },
  "google": {
-  "last_search": "2026-12-13T14:38:43.461921+00:00",
+  "last_search": "2026-12-14T05:45:50.747109+00:00",
   "month": "2026-12",
-  "next": 189,
-  "used": 23
+  "next": 190,
+  "used": 24
  },
  "last_post": {
-  "tech": "2026-12-13T14:38:43.461921+00:00",
-  "web3": "2026-12-13T14:38:43.461921+00:00"
+  "tech": "2026-12-14T05:45:50.747109+00:00",
+  "web3": "2026-12-14T05:45:50.747109+00:00"
  },
  "platforms": {
   "1inch": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "1password": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "a16zcrypto": {
    "ats": "none",
@@ -337,23 +337,27 @@
   },
   "agoda": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "agora": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "airbyte": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "airtable": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "airtasker": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "alchemy": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "alchemypay": {
    "ats": "none",
@@ -361,7 +365,11 @@
   },
   "algolia": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "algorand": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "algorandfoundation": {
    "ats": "none",
@@ -369,15 +377,15 @@
   },
   "ambergroup": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "amplitude": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "anchorage": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "anchoragedigital": {
    "ats": "none",
@@ -385,7 +393,7 @@
   },
   "animocabrands": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "ankr": {
    "ats": "none",
@@ -397,11 +405,11 @@
   },
   "aptoslabs": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "arbitrumfoundation": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "argent": {
    "ats": "none",
@@ -413,7 +421,11 @@
   },
   "asana": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "atlassian": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "auros": {
    "ats": "none",
@@ -423,13 +435,17 @@
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "avalanche": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "avara": {
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
   "b2c2": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "babylonlabs": {
    "ats": "none",
@@ -439,9 +455,17 @@
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "banxa": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "base": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "benchling": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "berachain": {
    "ats": "none",
@@ -449,11 +473,11 @@
   },
   "binance": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "bitfinex": {
    "ats": "workable",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "bitflyer": {
    "ats": "none",
@@ -461,31 +485,31 @@
   },
   "bitget": {
    "ats": "workable",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "bitgo": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "bitkub": {
    "ats": "breezy",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "bitmex": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "bitpanda": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "bitso": {
    "ats": "bamboohr",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "bitstamp": {
    "ats": "workable",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "bitwise": {
    "ats": "none",
@@ -497,47 +521,67 @@
   },
   "blockchain": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "blockdaemon": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "blockworks": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "blur": {
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "bridge": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "bridgexyz": {
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "browserstack": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "bukalapak": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "bullish": {
    "ats": "breezy",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "bvnk": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "bybit": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "calendly": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "canva": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "carousell": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "ceffu": {
    "ats": "bamboohr",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "celestia": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "celestialabs": {
    "ats": "none",
@@ -545,15 +589,15 @@
   },
   "celonis": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "centrifuge": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "certik": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "chainalysis": {
    "ats": "none",
@@ -563,29 +607,37 @@
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "chainsafe": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "chainsecurity": {
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
   "chainstack": {
    "ats": "bamboohr",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "chargebee": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "circle": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "cloudflare": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "cobo": {
    "ats": "bamboohr",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "coinbase": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "coincheck": {
    "ats": "none",
@@ -593,15 +645,19 @@
   },
   "coindcx": {
    "ats": "pinpoint",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "coindesk": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "coinhako": {
    "ats": "workable",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "coinjar": {
    "ats": "workable",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "coinmetrics": {
    "ats": "none",
@@ -609,39 +665,39 @@
   },
   "coinshares": {
    "ats": "teamtailor",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "coinswitch": {
    "ats": "workable",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "compound": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "confluent": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "consensys": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "contentful": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "copper": {
    "ats": "workable",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "copperco": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "coupang": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "cronos": {
    "ats": "none",
@@ -653,7 +709,7 @@
   },
   "crypto": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "cryptocom": {
    "ats": "none",
@@ -661,7 +717,7 @@
   },
   "cultureamp": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "cumberland": {
    "ats": "none",
@@ -677,7 +733,7 @@
   },
   "datadog": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "dbsdigitalexchange": {
    "ats": "none",
@@ -687,17 +743,25 @@
    "ats": "none",
    "checked": "2026-12-08T05:13:08.313063+00:00"
   },
+  "deliveryhero": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "deribit": {
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
   "dfns": {
    "ats": "workable",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "discord": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "doordash": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "dourolabs": {
    "ats": "none",
@@ -705,11 +769,11 @@
   },
   "drata": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "dropbox": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "dunamu": {
    "ats": "none",
@@ -717,11 +781,15 @@
   },
   "dune": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "duneanalytics": {
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
+  },
+  "dunzo": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "dydx": {
    "ats": "none",
@@ -745,31 +813,39 @@
   },
   "elastic": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "elliptic": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "employmenthero": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "emurgo": {
    "ats": "breezy",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "ethena": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "ethenalabs": {
    "ats": "teamtailor",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "ethereumfoundation": {
    "ats": "smartrecruiters",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "exodus": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "falconx": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "farcaster": {
    "ats": "none",
@@ -777,35 +853,39 @@
   },
   "figma": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "figment": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "figure": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "filecoinfoundation": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "fireblocks": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "fivetran": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "flashbots": {
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "flipkart": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "flowdesk": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "flowfoundation": {
    "ats": "none",
@@ -813,7 +893,11 @@
   },
   "fly": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "foodpanda": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "fordefi": {
    "ats": "none",
@@ -821,15 +905,15 @@
   },
   "framework": {
    "ats": "breezy",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "freshworks": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "galaxy": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "galaxydigital": {
    "ats": "none",
@@ -837,7 +921,11 @@
   },
   "galaxydigitalservices": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "garena": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "gateio": {
    "ats": "none",
@@ -845,15 +933,23 @@
   },
   "gemini": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "github": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "gitlab": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "glassnode": {
    "ats": "bamboohr",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "glints": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "gmx": {
    "ats": "none",
@@ -861,19 +957,27 @@
   },
   "gnosis": {
    "ats": "bamboohr",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "gojek": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "gotogroup": {
    "ats": "none",
    "checked": "2026-12-08T05:13:08.313063+00:00"
   },
+  "grab": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "grafanalabs": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "grayscale": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "gsr": {
    "ats": "none",
@@ -881,11 +985,15 @@
   },
   "gsrmarkets": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "hashgraph": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "hashicorp": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "hashkey": {
    "ats": "none",
@@ -903,13 +1011,17 @@
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "hubspot": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "immunefi": {
    "ats": "none",
    "checked": "2026-12-11T16:35:34.780233+00:00"
   },
   "immutable": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "independentreserve": {
    "ats": "none",
@@ -921,7 +1033,7 @@
   },
   "injective": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "injectivelabs": {
    "ats": "none",
@@ -933,15 +1045,23 @@
   },
   "instacart": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "interchain": {
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "interoplabs": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "iohk": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "jito": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "jitolabs": {
    "ats": "none",
@@ -949,11 +1069,11 @@
   },
   "jumpcrypto": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "jumptrading": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "jupiter": {
    "ats": "none",
@@ -961,11 +1081,27 @@
   },
   "kaiko": {
    "ats": "lever_eu",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "kakao": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "kava": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "keyrock": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "kiln": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "klook": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "komainu": {
    "ats": "none",
@@ -973,7 +1109,7 @@
   },
   "kraken": {
    "ats": "workable",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "kucoin": {
    "ats": "none",
@@ -981,15 +1117,19 @@
   },
   "lattice": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "layerzerolabs": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "lazada": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "ledger": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "ledn": {
    "ats": "none",
@@ -998,6 +1138,10 @@
   "lemoncash": {
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
+  },
+  "lido": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "lidofinance": {
    "ats": "none",
@@ -1009,27 +1153,31 @@
   },
   "linear": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "lineyahoo": {
    "ats": "none",
    "checked": "2026-12-08T05:13:08.313063+00:00"
   },
+  "linktree": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "loom": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "luno": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "lyft": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "magiceden": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "magiclabs": {
    "ats": "none",
@@ -1041,7 +1189,7 @@
   },
   "mantle": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "maplefinance": {
    "ats": "none",
@@ -1057,15 +1205,19 @@
   },
   "meesho": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "mercadobitcoin": {
    "ats": "workable",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "mercari": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "mercuryo": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "merkle": {
    "ats": "none",
@@ -1073,11 +1225,11 @@
   },
   "merklescience": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "messari": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "metamask": {
    "ats": "none",
@@ -1089,11 +1241,11 @@
   },
   "miro": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "mixpanel": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "monad": {
    "ats": "none",
@@ -1105,15 +1257,15 @@
   },
   "mongodb": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "moonpay": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "morpho": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "morpholabs": {
    "ats": "none",
@@ -1129,7 +1281,7 @@
   },
   "mystenlabs": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "mythicalgames": {
    "ats": "none",
@@ -1137,31 +1289,43 @@
   },
   "n8n": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "nansen": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "naver": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "near": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "nearfoundation": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "neon": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "nexo": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "ninjavan": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "notabene": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "offchainlabs": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "ohmyhome": {
    "ats": "none",
@@ -1169,35 +1333,39 @@
   },
   "okta": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "okx": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "ondofinance": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "opensea": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "openzeppelin": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "oplabs": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "optimism": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "osl": {
    "ats": "workable",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "oyster": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "p2pvalidator": {
    "ats": "none",
@@ -1209,11 +1377,11 @@
   },
   "paradigm": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "parity": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "paritytechnologies": {
    "ats": "none",
@@ -1221,15 +1389,19 @@
   },
   "paxos": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "pendle": {
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "personio": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "phantom": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "pintu": {
    "ats": "none",
@@ -1237,7 +1409,11 @@
   },
   "planetscale": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "polygon": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "polygonlabs": {
    "ats": "none",
@@ -1245,7 +1421,19 @@
   },
   "posthog": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "postman": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "privy": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "propertyguru": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "protocollabs": {
    "ats": "none",
@@ -1257,15 +1445,15 @@
   },
   "qredo": {
    "ats": "workable",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "quicknode": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "railway": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "rainbow": {
    "ats": "none",
@@ -1275,17 +1463,25 @@
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "rakuten": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "rampnetwork": {
    "ats": "none",
    "checked": "2026-12-09T17:02:42.714792+00:00"
   },
+  "razer": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "remotecom": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "render": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "retool": {
    "ats": "none",
@@ -1293,31 +1489,39 @@
   },
   "ripio": {
    "ats": "workable",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "ripple": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "safe": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "safeglobal": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "safeheron": {
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "safetyculture": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "samsara": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "sardine": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "satoshilabs": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "sbivc": {
    "ats": "none",
@@ -1327,9 +1531,17 @@
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "sea": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "securitize": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "segment": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "seilabs": {
    "ats": "none",
@@ -1341,27 +1553,51 @@
   },
   "sentry": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "shopback": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "shopee": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "shopify": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "sigma": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "skyecosystem": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "skymavis": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "smartcontractkit": {
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "smartnews": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "snowflake": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "snyk": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "solana": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "solanafoundation": {
    "ats": "none",
@@ -1369,11 +1605,11 @@
   },
   "solanalabs": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "sorare": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "spearbit": {
    "ats": "none",
@@ -1381,11 +1617,11 @@
   },
   "squarespace": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "starknetfoundation": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "starkware": {
    "ats": "none",
@@ -1393,7 +1629,7 @@
   },
   "stellar": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "stellardevelopmentfoundation": {
    "ats": "none",
@@ -1401,7 +1637,7 @@
   },
   "straitsx": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "suifoundation": {
    "ats": "none",
@@ -1409,11 +1645,15 @@
   },
   "supabase": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "superstate": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "swiggy": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "swirldslabs": {
    "ats": "none",
@@ -1429,7 +1669,7 @@
   },
   "tailscale": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "talos": {
    "ats": "none",
@@ -1449,11 +1689,11 @@
   },
   "temporal": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "tenderly": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "theblock": {
    "ats": "none",
@@ -1463,17 +1703,25 @@
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "thoughtspot": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "tiket": {
    "ats": "none",
    "checked": "2026-12-08T05:13:08.313063+00:00"
   },
   "toast": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "tokocrypto": {
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
+  },
+  "tokopedia": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "ton": {
    "ats": "none",
@@ -1487,13 +1735,25 @@
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "trailofbits": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "transak": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "traveloka": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "trilitech": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "triplea": {
    "ats": "recruitee",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "trmlabs": {
    "ats": "none",
@@ -1501,23 +1761,27 @@
   },
   "trustwallet": {
    "ats": "bamboohr",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "turnkey": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "twilio": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "typeform": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "uber": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "uniswap": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "uniswaplabs": {
    "ats": "none",
@@ -1529,7 +1793,7 @@
   },
   "uphold": {
    "ats": "bamboohr",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "upholdinc": {
    "ats": "none",
@@ -1541,19 +1805,19 @@
   },
   "valr": {
    "ats": "workable",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "vanta": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "vercel": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "verkada": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "web3auth": {
    "ats": "none",
@@ -1565,7 +1829,7 @@
   },
   "webflow": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "wintermute": {
    "ats": "none",
@@ -1575,9 +1839,13 @@
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "wirex": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "wiz": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "worldcoin": {
    "ats": "none",
@@ -1593,7 +1861,7 @@
   },
   "xero": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "xlabs": {
    "ats": "none",
@@ -1605,19 +1873,27 @@
   },
   "youhodler": {
    "ats": "bamboohr",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "yugalabs": {
    "ats": "bamboohr",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "zalora": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "zapier": {
    "ats": "ashby",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "zendesk": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "zerion": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "zerohash": {
    "ats": "none",
@@ -1625,7 +1901,7 @@
   },
   "zeta": {
    "ats": "lever",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   },
   "zksync": {
    "ats": "none",
@@ -1635,13 +1911,21 @@
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
+  "zoho": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "zomato": {
+   "ats": "workable",
+   "checked": "2026-12-14T05:45:50.747109+00:00"
+  },
   "zora": {
    "ats": "none",
    "checked": "2026-12-13T14:38:43.461921+00:00"
   },
   "zscaler": {
    "ats": "greenhouse",
-   "checked": "2026-12-13T14:38:43.461921+00:00"
+   "checked": "2026-12-14T05:45:50.747109+00:00"
   }
  },
  "remotive_last": "2026-10-17T17:41:29.990097+00:00",
@@ -2613,6 +2897,10 @@
   "tech::ab:1bfb47ff-500f-47c7-b933-3693e26aca1e": {
    "ch": "tech",
    "t": "2026-11-18T04:35:13.209320+00:00"
+  },
+  "tech::ab:1c34abf5-c65b-42d3-af8b-b3f13908f714": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::ab:1c8dbe2c-60b3-4d66-a73f-95dffe416626": {
    "ch": "tech",
@@ -6778,6 +7066,10 @@
    "ch": "tech",
    "t": "2026-12-08T16:55:52.147905+00:00"
   },
+  "tech::activate interactive pte ltd|business analyst a26498": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "tech::activate interactive pte ltd|business analyst a27004": {
    "ch": "tech",
    "t": "2026-11-05T11:14:04.235693+00:00"
@@ -6985,6 +7277,10 @@
   "tech::activate interactive pte ltd|full stack engineer a26489": {
    "ch": "tech",
    "t": "2026-12-08T16:55:52.147905+00:00"
+  },
+  "tech::activate interactive pte ltd|full stack engineer a26497": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::activate interactive pte ltd|full stack engineer mtbh": {
    "ch": "tech",
@@ -7458,6 +7754,10 @@
    "ch": "tech",
    "t": "2026-11-19T13:34:21.101814+00:00"
   },
+  "tech::agoda|associate manager flights marketing bangkok based relocation provided": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "tech::agoda|associate manager partnership strategy and operations bangkok based": {
    "ch": "tech",
    "t": "2026-11-19T13:34:21.101814+00:00"
@@ -7741,6 +8041,10 @@
   "tech::agoda|indirect tax manager advisory bangkok based relocation provided": {
    "ch": "tech",
    "t": "2026-11-24T13:59:02.971149+00:00"
+  },
+  "tech::agoda|indirect tax senior manager advisory bangkok based relocation provided": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::agoda|infra senior software engineer kubernetes platform bangkok based relocation provided": {
    "ch": "tech",
@@ -8826,6 +9130,10 @@
    "ch": "tech",
    "t": "2026-10-30T02:01:48.887566+00:00"
   },
+  "tech::asana|customer success manager korean speaking": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "tech::asana|cx technical enablement partner": {
    "ch": "tech",
    "t": "2026-10-27T13:23:56.142279+00:00"
@@ -9429,6 +9737,10 @@
   "tech::binance|ai evaluation product manager": {
    "ch": "tech",
    "t": "2026-12-04T06:09:33.044492+00:00"
+  },
+  "tech::binance|ai evaluation product manager data": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::binance|ai intrusion detection engineer": {
    "ch": "tech",
@@ -11590,6 +11902,10 @@
    "ch": "tech",
    "t": "2026-11-26T02:55:16.793464+00:00"
   },
+  "tech::cloudflare|enterprise account executive indonesia telco": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "tech::cloudflare|enterprise account executive mexico": {
    "ch": "tech",
    "t": "2026-11-07T02:03:45.039849+00:00"
@@ -11797,6 +12113,10 @@
   "tech::cloudflare|named account executive indonesia public sector": {
    "ch": "tech",
    "t": "2026-11-02T07:46:48.914364+00:00"
+  },
+  "tech::cloudflare|named account executive indonesia telco": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::cloudflare|named account executive norway finland": {
    "ch": "tech",
@@ -16594,6 +16914,10 @@
    "ch": "tech",
    "t": "2026-12-11T16:35:34.780233+00:00"
   },
+  "tech::gh:4010524201": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "tech::gh:4391015009": {
    "ch": "tech",
    "t": "2026-10-18T11:30:59.394003+00:00"
@@ -17881,6 +18205,10 @@
   "tech::gh:5073404101": {
    "ch": "tech",
    "t": "2026-12-11T16:35:34.780233+00:00"
+  },
+  "tech::gh:5077743101": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::gh:5085027007": {
    "ch": "tech",
@@ -19557,6 +19885,10 @@
   "tech::gh:5312757007": {
    "ch": "tech",
    "t": "2026-12-04T06:09:33.044492+00:00"
+  },
+  "tech::gh:5312770007": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::gh:5313274007": {
    "ch": "tech",
@@ -25146,6 +25478,10 @@
    "ch": "tech",
    "t": "2026-12-09T17:02:42.714792+00:00"
   },
+  "tech::gh:8350821": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "tech::gh:8350824": {
    "ch": "tech",
    "t": "2026-11-09T22:32:27.164695+00:00"
@@ -28706,6 +29042,22 @@
    "ch": "tech",
    "t": "2026-12-13T01:20:18.905099+00:00"
   },
+  "tech::gh:8484195": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "tech::gh:8484211": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "tech::gh:8484221": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "tech::gh:8484222": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "tech::gh:8579474002": {
    "ch": "tech",
    "t": "2026-11-18T04:35:13.209320+00:00"
@@ -30378,6 +30730,10 @@
    "ch": "tech",
    "t": "2026-12-11T16:35:34.780233+00:00"
   },
+  "tech::gh:8980289002": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "tech::gh:8982327002": {
    "ch": "tech",
    "t": "2026-12-12T08:51:22.789602+00:00"
@@ -31121,6 +31477,10 @@
   "tech::gitlab|senior solutions architect": {
    "ch": "tech",
    "t": "2026-10-22T07:45:46.268154+00:00"
+  },
+  "tech::gitlab|senior solutions architect australia": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::gitlab|senior solutions architect east enterprise team": {
    "ch": "tech",
@@ -32449,6 +32809,10 @@
   "tech::government technology agency|cybersecurity workforce development": {
    "ch": "tech",
    "t": "2026-10-21T14:07:55.703759+00:00"
+  },
+  "tech::government technology agency|data scientist singpass": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::government technology agency|deputy assistant design director case central msf": {
    "ch": "tech",
@@ -34146,6 +34510,10 @@
    "ch": "tech",
    "t": "2026-10-18T11:30:59.394003+00:00"
   },
+  "tech::lv:0770ebb0-71ea-41a4-bbb4-863524e11255": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "tech::lv:078ed081-2d3e-4120-ab19-36063272cf8d": {
    "ch": "tech",
    "t": "2026-11-19T13:34:21.101814+00:00"
@@ -35505,6 +35873,10 @@
   "tech::meesho|manager m a": {
    "ch": "tech",
    "t": "2026-12-01T07:04:15.089194+00:00"
+  },
+  "tech::meesho|manager senior manager hrbp": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::meesho|product designer ii kirana club": {
    "ch": "tech",
@@ -43658,6 +44030,10 @@
    "ch": "tech",
    "t": "2026-11-06T08:00:25.626246+00:00"
   },
+  "tech::url:https://apply.workable.com/j/3130870820": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "tech::url:https://apply.workable.com/j/32053b45e4": {
    "ch": "tech",
    "t": "2026-11-03T09:43:59.644690+00:00"
@@ -44345,6 +44721,10 @@
   "tech::url:https://apply.workable.com/j/a73f797b5e": {
    "ch": "tech",
    "t": "2026-11-20T13:15:46.649545+00:00"
+  },
+  "tech::url:https://apply.workable.com/j/a7a12f422f": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::url:https://apply.workable.com/j/a7a1d56a5a": {
    "ch": "tech",
@@ -46313,6 +46693,14 @@
   "tech::url:https://boards.greenhouse.io/cloudflare/jobs/8477140": {
    "ch": "tech",
    "t": "2026-12-12T08:51:22.789602+00:00"
+  },
+  "tech::url:https://boards.greenhouse.io/cloudflare/jobs/8484221": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "tech::url:https://boards.greenhouse.io/cloudflare/jobs/8484222": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::url:https://boards.greenhouse.io/embed/job_app": {
    "ch": "tech",
@@ -48350,6 +48738,10 @@
    "ch": "tech",
    "t": "2026-12-11T16:35:34.780233+00:00"
   },
+  "tech::url:https://job-boards.eu.greenhouse.io/binance/jobs/5077743101": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "tech::url:https://job-boards.eu.greenhouse.io/bitpanda/jobs/4963196101": {
    "ch": "tech",
    "t": "2026-11-16T22:22:03.782136+00:00"
@@ -49677,6 +50069,14 @@
   "tech::url:https://job-boards.greenhouse.io/agoda/jobs/8477074": {
    "ch": "tech",
    "t": "2026-12-12T08:51:22.789602+00:00"
+  },
+  "tech::url:https://job-boards.greenhouse.io/agoda/jobs/8484195": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "tech::url:https://job-boards.greenhouse.io/agoda/jobs/8484211": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::url:https://job-boards.greenhouse.io/airtable/jobs/8579474002": {
    "ch": "tech",
@@ -51881,6 +52281,10 @@
   "tech::url:https://job-boards.greenhouse.io/gitlab/jobs/8980159002": {
    "ch": "tech",
    "t": "2026-12-11T16:35:34.780233+00:00"
+  },
+  "tech::url:https://job-boards.greenhouse.io/gitlab/jobs/8980289002": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::url:https://job-boards.greenhouse.io/govtech/jobs/4005330201": {
    "ch": "tech",
@@ -55441,6 +55845,10 @@
   "tech::url:https://job-boards.greenhouse.io/zscaler/jobs/5312757007": {
    "ch": "tech",
    "t": "2026-12-04T06:09:33.044492+00:00"
+  },
+  "tech::url:https://job-boards.greenhouse.io/zscaler/jobs/5312770007": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::url:https://job-boards.greenhouse.io/zscaler/jobs/5313493007": {
    "ch": "tech",
@@ -59714,6 +60122,10 @@
    "ch": "tech",
    "t": "2026-11-30T15:49:32.881989+00:00"
   },
+  "tech::url:https://jobs.ashbyhq.com/xero/1c34abf5-c65b-42d3-af8b-b3f13908f714": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "tech::url:https://jobs.ashbyhq.com/xero/1d373470-e9ad-4984-af4f-c9ec35fc927b": {
    "ch": "tech",
    "t": "2026-10-26T14:25:35.795290+00:00"
@@ -60646,6 +61058,10 @@
    "ch": "tech",
    "t": "2026-12-11T16:35:34.780233+00:00"
   },
+  "tech::url:https://jobs.careers.gov.sg/jobs/greenhouse/4010524201": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "tech::url:https://jobs.citi.com/job/singapore/lead-software-engineer-java-vice-president/287/102210702800": {
    "ch": "tech",
    "t": "2026-10-25T16:36:19.840304+00:00"
@@ -61033,6 +61449,10 @@
   "tech::url:https://jobs.lever.co/meesho/0759d672-8d92-496a-a7c9-22bc2ec45d61": {
    "ch": "tech",
    "t": "2026-10-18T11:30:59.394003+00:00"
+  },
+  "tech::url:https://jobs.lever.co/meesho/0770ebb0-71ea-41a4-bbb4-863524e11255": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::url:https://jobs.lever.co/meesho/081a3505-e60b-46ed-bbf8-a6a0be5a933e": {
    "ch": "tech",
@@ -63369,6 +63789,10 @@
   "tech::url:https://www.asana.com/jobs/apply/8350819": {
    "ch": "tech",
    "t": "2026-12-09T17:02:42.714792+00:00"
+  },
+  "tech::url:https://www.asana.com/jobs/apply/8350821": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::url:https://www.asana.com/jobs/apply/8355820": {
    "ch": "tech",
@@ -68186,6 +68610,10 @@
    "ch": "tech",
    "t": "2026-11-06T08:00:25.626246+00:00"
   },
+  "tech::wk:3130870820": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "tech::wk:32053B45E4": {
    "ch": "tech",
    "t": "2026-11-03T09:43:59.644690+00:00"
@@ -68873,6 +69301,10 @@
   "tech::wk:A73F797B5E": {
    "ch": "tech",
    "t": "2026-11-20T13:15:46.649545+00:00"
+  },
+  "tech::wk:A7A12F422F": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::wk:A7A1D56A5A": {
    "ch": "tech",
@@ -69841,6 +70273,10 @@
   "tech::xero|solutions consultant accounting payroll": {
    "ch": "tech",
    "t": "2026-11-21T02:36:58.961122+00:00"
+  },
+  "tech::xero|staff applied scientist ai products": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::xero|staff data scientist product": {
    "ch": "tech",
@@ -71025,6 +71461,10 @@
   "tech::zscaler|sr staff software development engineer go dataplane sd wan": {
    "ch": "tech",
    "t": "2026-10-18T11:30:59.394003+00:00"
+  },
+  "tech::zscaler|sr staff software development engineer go microservices": {
+   "ch": "tech",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "tech::zscaler|sr staff software development engineer networking go": {
    "ch": "tech",
@@ -72414,6 +72854,10 @@
    "ch": "web3",
    "t": "2026-12-04T06:09:33.044492+00:00"
   },
+  "web3::binance|ai evaluation product manager data": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "web3::binance|ai intrusion detection engineer": {
    "ch": "web3",
    "t": "2026-12-07T15:48:51.920545+00:00"
@@ -72577,6 +73021,10 @@
   "web3::binance|binance accelerator program creative operations": {
    "ch": "web3",
    "t": "2026-10-17T18:14:50.137440+00:00"
+  },
+  "web3::binance|binance accelerator program creator partnership": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "web3::binance|binance accelerator program crm operations apac based": {
    "ch": "web3",
@@ -72773,6 +73221,10 @@
   "web3::binance|binance accelerator programme campaigns operations binance square": {
    "ch": "web3",
    "t": "2026-10-17T18:14:50.137440+00:00"
+  },
+  "web3::binance|binance content editor": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "web3::binance|blockchain engineer binance wallet": {
    "ch": "web3",
@@ -76882,6 +77334,10 @@
    "ch": "web3",
    "t": "2026-10-23T07:43:30.343317+00:00"
   },
+  "web3::direct counsel|cryptocurrency amp technology transactions associate attorney 2 5 years": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "web3::divit technologies inc|blockchain developer web3": {
    "ch": "web3",
    "t": "2026-10-29T10:13:07.392142+00:00"
@@ -80590,6 +81046,10 @@
    "ch": "web3",
    "t": "2026-12-08T16:55:52.147905+00:00"
   },
+  "web3::gh:5072434101": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "web3::gh:5072571101": {
    "ch": "web3",
    "t": "2026-12-09T17:02:42.714792+00:00"
@@ -80634,9 +81094,29 @@
    "ch": "web3",
    "t": "2026-12-11T16:35:34.780233+00:00"
   },
+  "web3::gh:5073954101": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "web3::gh:5073956101": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "web3::gh:5074274101": {
    "ch": "web3",
    "t": "2026-12-13T14:38:43.461921+00:00"
+  },
+  "web3::gh:5077727101": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "web3::gh:5077743101": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "web3::gh:5077757101": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "web3::gh:6220131004": {
    "ch": "web3",
@@ -86006,6 +86486,10 @@
    "ch": "web3",
    "t": "2026-11-02T07:46:48.914364+00:00"
   },
+  "web3::straitsx|compliance manager": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "web3::straitsx|customer success manager": {
    "ch": "web3",
    "t": "2026-10-20T01:56:17.862853+00:00"
@@ -86049,6 +86533,10 @@
   "web3::straitsx|regulatory compliance officer": {
    "ch": "web3",
    "t": "2026-11-02T07:46:48.914364+00:00"
+  },
+  "web3::straitsx|sales manager": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "web3::straitsx|senior associate organization performance management": {
    "ch": "web3",
@@ -86101,6 +86589,10 @@
   "web3::straitsx|strategic projects associate country manager s office": {
    "ch": "web3",
    "t": "2026-11-30T15:49:32.881989+00:00"
+  },
+  "web3::straitsx|treasury strategy manager": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "web3::straitsx|treasury strategy senior manager": {
    "ch": "web3",
@@ -88362,6 +88854,18 @@
    "ch": "web3",
    "t": "2026-12-11T16:35:34.780233+00:00"
   },
+  "web3::url:https://job-boards.eu.greenhouse.io/binance/jobs/5073954101": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "web3::url:https://job-boards.eu.greenhouse.io/binance/jobs/5073956101": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "web3::url:https://job-boards.eu.greenhouse.io/binance/jobs/5077743101": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "web3::url:https://job-boards.eu.greenhouse.io/bitpanda/jobs/4963196101": {
    "ch": "web3",
    "t": "2026-11-16T22:22:03.782136+00:00"
@@ -89473,6 +89977,18 @@
   "web3::url:https://job-boards.eu.greenhouse.io/straitsx/jobs/5057910101": {
    "ch": "web3",
    "t": "2026-12-04T06:09:33.044492+00:00"
+  },
+  "web3::url:https://job-boards.eu.greenhouse.io/straitsx/jobs/5072434101": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "web3::url:https://job-boards.eu.greenhouse.io/straitsx/jobs/5077727101": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
+  "web3::url:https://job-boards.eu.greenhouse.io/straitsx/jobs/5077757101": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "web3::url:https://job-boards.greenhouse.io/bitgo/jobs/8853156002": {
    "ch": "web3",
@@ -93309,6 +93825,10 @@
   "web3::url:https://web3.career/r/4idn1utm__bqy4ax": {
    "ch": "web3",
    "t": "2026-10-17T20:42:41.527399+00:00"
+  },
+  "web3::url:https://web3.career/r/4ido2utm__bqy4ax": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "web3::url:https://web3.career/r/4ijn2utm__bqy4ax": {
    "ch": "web3",
@@ -97434,6 +97954,10 @@
    "ch": "web3",
    "t": "2026-12-13T14:38:43.461921+00:00"
   },
+  "web3::w3c:156828": {
+   "ch": "web3",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "web3::w3c:20697": {
    "ch": "web3",
    "t": "2026-10-29T02:35:38.769721+00:00"
@@ -98008,6 +98532,10 @@
    "l": "Finance, trading and investment people with 4+ years of experience",
    "t": "2026-12-08T16:55:52.147905+00:00"
   },
+  "activate interactive pte ltd|business analyst a26498": {
+   "l": "Data business analysts, 5+ yrs; data transformation, stakeholder engagement, problem analysis",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "activate interactive pte ltd|business analyst a27004": {
    "l": "Business analysts, 3+ yrs; product insights, stakeholder management, data analysis",
    "t": "2026-11-05T11:14:04.235693+00:00"
@@ -98215,6 +98743,10 @@
   "activate interactive pte ltd|full stack engineer a26489": {
    "l": "Engineers with 7+ years of experience",
    "t": "2026-12-08T16:55:52.147905+00:00"
+  },
+  "activate interactive pte ltd|full stack engineer a26497": {
+   "l": "Webmasters, 2+ yrs; CMS, React, troubleshooting",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "activate interactive pte ltd|full stack engineer mtbh": {
    "l": "Full stack engineers, 3+ yrs; React, Node.js, cloud infrastructure",
@@ -98664,6 +99196,10 @@
    "l": "Strategy and ops professionals, 4+ yrs; data analysis, project management, automation",
    "t": "2026-11-19T13:34:21.101814+00:00"
   },
+  "agoda|associate manager flights marketing bangkok based relocation provided": {
+   "l": "Data analysts, 5+ yrs; SQL, Tableau, marketing strategy",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "agoda|associate manager partnership strategy and operations bangkok based": {
    "l": "Partnership strategists, 3+ yrs; operations, data analysis, project management",
    "t": "2026-11-19T13:34:21.101814+00:00"
@@ -98915,6 +99451,10 @@
   "agoda|indirect tax manager advisory bangkok based relocation provided": {
    "l": "Experienced finance, trading and investment people with 9+ years of experience",
    "t": "2026-11-24T13:59:02.971149+00:00"
+  },
+  "agoda|indirect tax senior manager advisory bangkok based relocation provided": {
+   "l": "Indirect tax managers, 10+ yrs; VAT, international tax, project management",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "agoda|infra senior software engineer kubernetes platform bangkok based relocation provided": {
    "l": "Senior infrastructure engineers, 5+ yrs; Kubernetes, Go, distributed systems",
@@ -99968,6 +100508,10 @@
    "l": "Enterprise CSMs, 5+ yrs; AI adoption, change management, enterprise accounts",
    "t": "2026-10-30T02:01:48.887566+00:00"
   },
+  "asana|customer success manager korean speaking": {
+   "l": "Korean-speaking enterprise CSMs, 5+ yrs; customer success, AI technology, account management",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "asana|cx technical enablement partner": {
    "l": "Professionals with 2+ years of experience",
    "t": "2026-10-27T13:23:56.142279+00:00"
@@ -100544,6 +101088,10 @@
    "l": "AI product managers, 3+ yrs; LLM evaluation, data analysis, metrics",
    "t": "2026-12-04T06:09:33.044492+00:00"
   },
+  "binance|ai evaluation product manager data": {
+   "l": "Financial data PMs, 3+ yrs; AI evaluation, market data, data analysis",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "binance|ai intrusion detection engineer": {
    "l": "AI security engineers, 1-3+ yrs; LLMs, intrusion detection, Python",
    "t": "2026-12-07T15:48:51.920545+00:00"
@@ -100612,6 +101160,10 @@
    "l": "Students or fresh grads, 0-2 yrs; instructional design, generative AI, compliance",
    "t": "2026-11-10T13:37:15.363681+00:00"
   },
+  "binance|binance accelerator program creator partnership": {
+   "l": "Early career talent, 0-2 yrs; partnerships, crypto creators, communication",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "binance|binance accelerator program crm operations apac based": {
    "l": "Early career talent, 0-1 yrs; digital marketing, CRM, Mandarin/English",
    "t": "2026-11-11T07:52:21.927464+00:00"
@@ -100675,6 +101227,10 @@
   "binance|binance accelerator program vip user operations": {
    "l": "Operators and generalists",
    "t": "2026-11-05T02:36:07.259845+00:00"
+  },
+  "binance|binance content editor": {
+   "l": "Crypto content editors, 3+ yrs; crypto writing, SEO, market knowledge",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "binance|campaign manager latam": {
    "l": "LATAM campaign managers, 5+ yrs; growth marketing, project management, data analytics",
@@ -103492,6 +104048,10 @@
    "l": "Enterprise account executives, 8+ yrs; cybersecurity, cloud sales, MEDDPICC",
    "t": "2026-11-26T02:55:16.793464+00:00"
   },
+  "cloudflare|enterprise account executive indonesia telco": {
+   "l": "Enterprise sales professionals, 7+ yrs; telco sales, SaaS, complex negotiations",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "cloudflare|enterprise account executive mexico": {
    "l": "BD and sales people with 6+ years of experience",
    "t": "2026-11-07T02:03:45.039849+00:00"
@@ -103679,6 +104239,10 @@
   "cloudflare|named account executive indonesia public sector": {
    "l": "Public sector sales professionals, 5+ yrs; enterprise sales, networking, relationship management",
    "t": "2026-11-02T07:46:48.914364+00:00"
+  },
+  "cloudflare|named account executive indonesia telco": {
+   "l": "Telco account executives, 5+ yrs; enterprise sales, network architecture, negotiation",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "cloudflare|named account executive norway finland": {
    "l": "Enterprise sales professionals, 6+ yrs; B2B sales, cloud security, networking",
@@ -106484,6 +107048,10 @@
    "l": "Enterprise sales leaders, 8+ yrs; financial markets, RWA tokenization, blockchain",
    "t": "2026-10-23T07:43:30.343317+00:00"
   },
+  "direct counsel|cryptocurrency amp technology transactions associate attorney 2 5 years": {
+   "l": "Technology transactions attorneys, 2-5 yrs; cryptocurrency, blockchain, contract drafting",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "discord|account executive media entertainment": {
    "l": "Media ad sales professionals, 6+ yrs; entertainment sales, digital advertising, client relationships",
    "t": "2026-11-20T03:34:42.254441+00:00"
@@ -109192,6 +109760,10 @@
    "l": "Solutions architects, 5+ yrs pre-sales; DevSecOps, cloud, client advisory",
    "t": "2026-10-22T07:45:46.268154+00:00"
   },
+  "gitlab|senior solutions architect australia": {
+   "l": "Solutions architects, 7+ yrs; DevSecOps, cloud architecture, customer advisory",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "gitlab|senior solutions architect east enterprise team": {
    "l": "Solutions architects, 5+ yrs; DevSecOps, enterprise sales, cloud architecture",
    "t": "2026-10-31T07:06:11.650803+00:00"
@@ -109483,6 +110055,10 @@
   "government technology agency|cybersecurity workforce development": {
    "l": "Professionals with 5+ years of experience",
    "t": "2026-10-21T14:07:55.703759+00:00"
+  },
+  "government technology agency|data scientist singpass": {
+   "l": "Data scientists, 3+ yrs; machine learning, Python, MLOps",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "government technology agency|deputy assistant design director case central msf": {
    "l": "Senior design leaders",
@@ -111927,6 +112503,10 @@
   "meesho|manager m a": {
    "l": "Tier 1 MBAs or CAs, 2-4 yrs; M&A, financial analysis, strategy",
    "t": "2026-12-01T07:04:15.089194+00:00"
+  },
+  "meesho|manager senior manager hrbp": {
+   "l": "HRBPs, 5+ yrs in tech startups; stakeholder management, analytics, problem-solving",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "meesho|product designer ii kirana club": {
    "l": "Product designers, 4+ yrs; 0-to-1 design, UX fundamentals, AI workflows",
@@ -117604,6 +118184,10 @@
    "l": "Fintech rev ops pros, 6+ yrs; commercial strategy, pricing, Salesforce",
    "t": "2026-11-02T07:46:48.914364+00:00"
   },
+  "straitsx|compliance manager": {
+   "l": "AML compliance managers, 5-8 yrs; KYC, team leadership, risk assessment",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "straitsx|customer success manager": {
    "l": "Fintech revops pros, 6+ yrs; pricing strategy, sales forecasting, CRM management",
    "t": "2026-10-20T01:56:17.862853+00:00"
@@ -117639,6 +118223,10 @@
   "straitsx|regulatory compliance officer": {
    "l": "Compliance graduates, 0-2 yrs; organization, attention to detail, communication",
    "t": "2026-11-02T07:46:48.914364+00:00"
+  },
+  "straitsx|sales manager": {
+   "l": "GCC fintech sales pros, 5+ yrs; stablecoin BD, enterprise fintech, VARA regulations",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "straitsx|senior associate organization performance management": {
    "l": "HR professionals, 3-5 yrs; performance management, analytics, stakeholder management",
@@ -117683,6 +118271,10 @@
   "straitsx|strategic projects associate country manager s office": {
    "l": "Fintech operators, 2-5 yrs; project coordination, payments, stakeholder management",
    "t": "2026-11-30T15:49:32.881989+00:00"
+  },
+  "straitsx|treasury strategy manager": {
+   "l": "Treasury professionals, 4-7 yrs; liquidity management, ALM, financial modelling",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "straitsx|treasury strategy senior manager": {
    "l": "Treasury professionals, 7+ yrs; ALM, liquidity risk, financial modelling",
@@ -120748,6 +121340,10 @@
    "l": "Solutions consultants, 5+ yrs; pre-sales, accounting workflows, solution architecture",
    "t": "2026-11-21T02:36:58.961122+00:00"
   },
+  "xero|staff applied scientist ai products": {
+   "l": "Applied scientists, 7+ yrs; machine learning, Python, NLP",
+   "t": "2026-12-14T05:45:50.747109+00:00"
+  },
   "xero|staff data scientist product": {
    "l": "Senior Data Scientists, 8+ yrs; Python, SQL, product experimentation, AI productionization",
    "t": "2026-10-28T05:57:42.009209+00:00"
@@ -121783,6 +122379,10 @@
   "zscaler|sr staff software development engineer cloud devops": {
    "l": "Experienced engineers with 10+ years of experience",
    "t": "2026-11-04T15:34:00.266722+00:00"
+  },
+  "zscaler|sr staff software development engineer go microservices": {
+   "l": "Senior backend engineers, 8+ yrs; Go, Python, cloud security",
+   "t": "2026-12-14T05:45:50.747109+00:00"
   },
   "zscaler|sr staff software development engineer networking go": {
    "l": "Experienced engineers with 10+ years of experience",
